@@ -18,5 +18,9 @@ Ester: ma ütleks, et mulle valmistas raskusi javaScripti põimimine meie veebil
 ***
 Kristen: alguses oli veidi harjumatu css'i classidest ja id'st aru saada, lisaks eri tag'id html'is, aga päris ruttu harjusin ära ja kokkuvõtteks midagi eriti raskuseks ei tulnud. Õppisin html'i ja css'i põhjalikumalt kasutama ja kinnistasin algseid teadmisi.
 ***
-Kati: 
+Kati:
+
+## Kasutatud allikad
+JavaScripti koodi saime siit:
+https://www.w3schools.com/js/js_whereto.asp 
 
