@@ -23,4 +23,6 @@ Kati:
 ## Kasutatud allikad
 JavaScripti koodi saime siit:
 https://www.w3schools.com/js/js_whereto.asp 
+Taust:
+https://www.toptal.com/designers/subtlepatterns/triangle-mosaic-pattern/
 
