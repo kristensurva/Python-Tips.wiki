@@ -9,7 +9,7 @@ Meil polnud väga kindlat tööjaotust ning kõik tegid seda, mida oli parasjagu
 Ester tegeles pigem vahelehtede ja nende sisuga, Kristen pani paika peamise kujunduse ja Kati tegi veebilehe esijalgse kondikava.
 
 ## Raskused tööprotsessis
-Esterile valmistas raskusi javaScripti põimimine veebilehte. Kristenile oli alguses css'i classidest ja id'st ning eri tag'idest html'is aru saamine harjumatu. Lõpuks saime üksteise abiga kõik raskused ületatud ning usume, et saime selgeks, kuidas ühte lihtsamat veebilehte koostada.
+Esterile valmistas raskusi javaScripti põimimine veebilehte. Kristenile oli alguses css'i classidest ja id'st ning eri tag'idest html'is aru saamine harjumatu. Lõpuks saime üksteise abiga kõik raskused ületatud ning usume, et saime selgeks, kuidas lihtsamat veebilehte koostada.
 
 ## Kasutatud allikad
 JavaScripti kood:
